@@ -1,3 +1,5 @@
+
+
 # ♪ Vivaldi
 Open-source ear training app for musicians
 
@@ -31,7 +33,7 @@ npm run lint
 
 
 ## Contributing
-Pull requests are welcome. For major changes, please open an issue first to discuss what you would like to change.
+Pull requests are welcome in the new Vivaldi repository at https://gitlab.com/vivaldi/vivaldi. For major changes, please open an issue first to discuss what you would like to change.
 
 ## License
 [MIT](https://gitlab.com/baris/vivaldi/-/blob/master/LICENSE)
